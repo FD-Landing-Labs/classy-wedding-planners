@@ -8,22 +8,26 @@ import { LenisProvider } from "@/components/providers/lenis-provider";
 const figtree = Figtree({
   variable: "--font-figtree",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800", "900"],
+  weight: ["300", "400", "500", "600", "700", "800", "900"]
 });
 
 export const metadata: Metadata = {
-  title: "Shanoory - Luxury Wedding Floral Design",
-  description: "Transform your wedding with breathtaking floral arrangements. Luxury wedding florals, bouquets, ceremony decor, and reception styling by Shanoory.",
+  title: "Classy Wedding Planners - Luxury Wedding planners",
+  description:
+    "Transform your wedding with breathtaking floral arrangements. Luxury wedding florals, bouquets, ceremony decor, and reception styling by Classy Wedding Planners."
 };
 
 export default function RootLayout({
-  children,
+  children
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
     <html lang="en">
-      <body className={`${figtree.variable} antialiased`} suppressHydrationWarning>
+      <body
+        className={`${figtree.variable} antialiased`}
+        suppressHydrationWarning
+      >
         <LenisProvider>
           {children}
           <FloatingBadge />
